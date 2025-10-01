@@ -1,0 +1,49 @@
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Configuration files with sensitive data
+config/database.php
+
+# Temporary files
+*.tmp
+*.TMP
+*~
+
+# Log files
+*.log
+
+# Cache files
+cache/
+tmp/
+
+# User uploaded files
+uploads/
+images/user/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Excel/Office files
+*.xlsx
+*.xls
+*.doc
+*.docx
+
+# Vendor/Library directories (if using Composer)
+vendor/
+
+# Node modules (if any)
+node_modules/
